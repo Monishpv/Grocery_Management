@@ -1,0 +1,10 @@
+{
+  "name": "freshbasket-live",
+  "private": true,
+  "version": "1.0.1",
+  "description": "Realtime grocery management storefront inspired by BigBasket.",
+  "scripts": {
+    "dev": "python3 run.py",
+    "start": "python3 run.py"
+  }
+}
